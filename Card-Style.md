@@ -1,6 +1,5 @@
 ### Standard
 Initial Value
-## Not Implemented
 ### Borderless
 ### Borderless Fade
 ### Frameless
